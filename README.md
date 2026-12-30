@@ -49,4 +49,4 @@ Official starter template showing how third-party Gorilla Tag mods can register 
    dotnet build -c Release
    ```
 
-For a full real-world mod with multiple pages (`WhoIsTalking` + `Optimizer`), see [WhoisTalking](https://github.com/brady55435/WhoisTalking).
+
