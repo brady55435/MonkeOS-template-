@@ -1,5 +1,7 @@
 # MonkeOS Custom Page Template
 
+**For a mod that uses MonkeOS for better info check out my [WhoIstalking](https://github.com/brady55435/WhoisTalking) for more understanding**
+
 Official starter template showing how third-party Gorilla Tag mods can register their own interactive screens inside [MonkeOS](https://github.com/brady55435/MonkeOS) (works in both **MonkeOS** and the **Computer Interface (`CI`)** theme).
 
 ## How to Make a MonkeOS Custom Page
